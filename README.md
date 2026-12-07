@@ -1,9 +1,8 @@
 <div align="center">
-<table width="640"><tr><td align="left" width="640">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="600" alt="ノートPCのキーボードの上で眠る番猫">
+  <img src="./assets/header-light.svg" width="720" alt="ノートPCのキーボードの上で眠る番猫">
 </picture>
 
 # Ryo Miyata
@@ -12,6 +11,8 @@ Hi, I'm Ryo (Rio is fine too), a web developer in Japan.
 
 はじめまして、リョウです。<br>
 上にいるのは、このページの番猫です。寝ているように見えますが、たぶん見張っています。
+
+</div>
 
 ## /now
 
@@ -31,6 +32,3 @@ AI はつい褒めてくれるので、レビューを頼むときは自分が�
 行き詰まったら、誰かに話してみてください。アヒルでも、猫でも、AI でも。
 
 Email: [miyata09x0084@gmail.com](mailto:miyata09x0084@gmail.com)
-
-</td></tr></table>
-</div>
