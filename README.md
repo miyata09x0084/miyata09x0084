@@ -1,39 +1,33 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="720" alt="ノートPCのキーボードの上で眠る番猫">
+</picture>
+
 # Ryo Miyata
 
-Hi, I'm Ryo(Call me Rio), a web developer in Aichi, Japan.
+Hi, I'm Ryo (Rio is fine too), a web developer in Japan.
 
-初めまして!!! リョウと言います。
-2020年に初めてHTMLを触り、これまでの言語経験は Ruby → Python → TypeScript で、動的型付け言語から静的型付け言語という流れです。
-趣味はアウトドア・温泉・音楽鑑賞です。
+はじめまして、リョウです。<br>
+上にいるのは、このページの番猫です。寝ているように見えますが、たぶん見張っています。
 
-## /Works
+</div>
 
-- ### [iekei-ramen-family-tree](https://github.com/miyata09x0084/iekei-ramen-family-tree)（[Live site](https://iekei-ramen-family-tree.vercel.app)）
+## /now
 
-**ラーメン店の師弟関係を、出典つきでたどれる Web アプリです。**
+最近は Claude Code と一緒に開発しています。コードは AI に書いてもらい、自分は「なぜそうしたのか」を説明してもらう係です。<br>
+AI はつい褒めてくれるので、レビューを頼むときは自分が書いたことを伏せています。
 
-いまは 28店・7世代の系図を眺められる版が動いています。これを「食べた店から次の一杯を理由つきで提案する」サービス「ツギイエ」へ作り替えているところです。
+`TypeScript` `Hono` `Cloudflare Workers` `Claude Code`
 
-`Next.js` `D3` `TypeScript`
+## /off
 
-- ### [kangeki_sbt](https://github.com/miyata09x0084/kangeki_sbt)
+好きなものは焚き火と炭酸泉。あったかいものには、だいたい弱いです。<br>
+最近はサカナクションと Lofi をよく聴いています。
 
-**お金に紐づかない感謝の気持ちを、社会的な価値に転換する「感謝の印」NFT です。**
+## /contact
 
-スマートコントラクト上で譲渡不能な NFT（SBT）を発行する仕組みです。お金のために売買できないので、純粋な価値交換になります。Web3 で新しい社会価値を生む仕組みが作れないか、試したものです。
+お気軽にどうぞ。
 
-`Solidity` `React` `MetaMask`
-
-- ### 物販の出品準備ツール (Private Repository)
-
-**写真を1枚撮ると、撮影リスト・説明文・価格案を AI が出してくれます。**
-
-出品を早く済ませつつ、商品の魅力もきちんと伝えるのが狙いです。
-
-※ ほかに作ったものは [リポジトリ一覧](https://github.com/miyata09x0084?tab=repositories) にあります。
-
-## /連絡
-
-| Platform | Link |
-| --- | --- |
-| Email | [miyata09x0084@gmail.com](mailto:miyata09x0084@gmail.com) |
+Email: [miyata09x0084@gmail.com](mailto:miyata09x0084@gmail.com)
