@@ -1,5 +1,3 @@
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img src="./assets/header-light.svg" width="720" alt="ノートPCのキーボードの上で眠る番猫">
@@ -11,8 +9,6 @@ Hi, I'm Ryo (Rio is fine too), a web developer in Japan.
 
 はじめまして、リョウです。<br>
 上にいるのは、このページの番猫です。寝ているように見えますが、たぶん見張っています。
-
-</div>
 
 ## /now
 
