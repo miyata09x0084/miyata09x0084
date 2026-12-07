@@ -16,7 +16,7 @@ Hi, I'm Ryo (Rio is fine too), a web developer in Japan.
 
 ## /now
 
-最近は Claude Code と一緒に開発しています。コードは AI に書いてもらい、自分は「なぜそうしたのか」を説明してもらう係です。<br>
+Claude Code と一緒に開発しています。コードは AI に書いてもらい、自分は「なぜそうしたのか」を説明してもらう係です。<br>
 AI はつい褒めてくれるので、レビューを頼むときは自分が書いたことを伏せています。
 
 `TypeScript` `Hono` `Cloudflare Workers` `Claude Code`
